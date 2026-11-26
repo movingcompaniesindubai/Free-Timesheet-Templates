@@ -1,0 +1,53 @@
+# Free Timesheet Templates – SEO Landing Page
+
+Target keyword: **free timesheet template**
+
+## Files
+
+| File | Purpose |
+|---|---|
+| `index.html` | Main page: premium gold-and-navy design, animations, 1000+ word SEO article, images, FAQ |
+| `robots.txt` | Allows all crawlers and points them to the sitemap |
+| `sitemap.xml` | Lists the main URL for search engines |
+| `README.md` | This setup guide |
+
+## Quick Start
+
+1. Upload all four files to the root folder of your web hosting (public_html, www, or your static host).
+2. Open `index.html` in a browser to preview it. No build step or server is needed.
+3. Replace every `https://www.yourdomain.com` with your real domain in:
+   - `index.html` (canonical link, og:url, JSON-LD mainEntityOfPage)
+   - `robots.txt` (Sitemap line)
+   - `sitemap.xml` (loc)
+4. Submit the sitemap in Google Search Console: Sitemaps → add `sitemap.xml` → Submit.
+
+## Design Notes
+
+- **Theme:** Luxury navy and gold palette with serif headings and clean sans-serif labels.
+- **Animations:** Shimmering gradient headline, floating hero illustration, animated timesheet bars, gold particles, and scroll-reveal sections. All motion is turned off automatically for visitors who prefer reduced motion.
+- **Images:** All images are inline SVG graphics. They are part of the HTML file itself, so they load instantly, need no external hosting, and never break.
+- **Responsive:** Layout adapts to phones and tablets.
+
+## SEO Structure
+
+- One `<h1>` containing the main keyword.
+- Keyword-relevant `<h2>` and `<h3>` headings throughout a 1000+ word article.
+- Title tag, meta description, keywords, Open Graph and Twitter tags are set.
+- Article schema (JSON-LD) is included.
+- The FAQ section uses native `<details>` elements, which are easy for search engines to read.
+
+## Link Placement
+
+The only outbound link is the anchor text **"Sum Hours"** in the second paragraph of the article, pointing to `https://sumhours.com/timesheet-template/`. No other links or contact buttons were added, as requested.
+
+## Updating Content
+
+- Edit article text directly inside `<article>` in `index.html`.
+- To add a real photo instead of an SVG, use an `<img>` tag with `loading="lazy"`, a descriptive `alt` text containing your keyword where natural, and an image compressed to under 200 KB (WebP recommended).
+- To change the colours, edit the `:root` variables at the top of the `<style>` block.
+
+## Before Publishing
+
+- Confirm the domain values listed above have been replaced.
+- Check the page on mobile and desktop.
+- Update the `datePublished` and `lastmod` dates when you make major changes.
